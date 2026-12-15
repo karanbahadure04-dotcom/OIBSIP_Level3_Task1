@@ -1,0 +1,16 @@
+{
+  "name": "slicecraft-pizza-app",
+  "version": "1.0.0",
+  "description": "Production-Grade Pizza Delivery & Inventory Management Platform",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently -k -n \"SERVER,CLIENT\" -c \"cyan.bold,yellow.bold\" \"npm --prefix server start\" \"npm --prefix client run dev\"",
+    "start": "concurrently -k -n \"SERVER,CLIENT\" -c \"cyan.bold,yellow.bold\" \"npm --prefix server start\" \"npm --prefix client run dev\"",
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
